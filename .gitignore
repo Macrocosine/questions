@@ -1,0 +1,8 @@
+bin/
+build/
+*.exe
+*.o
+*.obj
+*.dSYM/
+.DS_Store
+Thumbs.db
